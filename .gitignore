@@ -1,0 +1,10 @@
+/build
+/dist
+/imgs
+/MouseControl
+/.idea
+*.pth
+*.pyc
+*.csv
+*.onnx
+packagetest.py
